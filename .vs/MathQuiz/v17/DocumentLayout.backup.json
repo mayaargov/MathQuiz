@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\s116218\\source\\repos\\MathQuiz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FEE3100-A46B-4116-8077-D4E426F926C6}|MathQuiz\\MathQuiz.csproj|c:\\users\\s116218\\source\\repos\\mathquiz\\mathquiz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FEE3100-A46B-4116-8077-D4E426F926C6}|MathQuiz\\MathQuiz.csproj|solutionrelative:mathquiz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FEE3100-A46B-4116-8077-D4E426F926C6}|MathQuiz\\MathQuiz.csproj|c:\\users\\s116218\\source\\repos\\mathquiz\\mathquiz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FEE3100-A46B-4116-8077-D4E426F926C6}|MathQuiz\\MathQuiz.csproj|solutionrelative:mathquiz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\s116218\\source\\repos\\MathQuiz\\MathQuiz\\Form1.cs",
+              "RelativeDocumentMoniker": "MathQuiz\\Form1.cs",
+              "ToolTip": "C:\\Users\\s116218\\source\\repos\\MathQuiz\\MathQuiz\\Form1.cs [Design]*",
+              "RelativeToolTip": "MathQuiz\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T16:43:02.806Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\s116218\\source\\repos\\MathQuiz\\MathQuiz\\Form1.cs",
+              "RelativeDocumentMoniker": "MathQuiz\\Form1.cs",
+              "ToolTip": "C:\\Users\\s116218\\source\\repos\\MathQuiz\\MathQuiz\\Form1.cs*",
+              "RelativeToolTip": "MathQuiz\\Form1.cs*",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T17:18:54.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
